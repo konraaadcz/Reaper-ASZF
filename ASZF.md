@@ -121,8 +121,6 @@ A Bot további használata a módosított feltételek elfogadását jelenti.
 
 Ez a dokumentum ismerteti, hogy Reaper ("Bot") milyen adatokat kezel, milyen célból és mennyi ideig.
 
-**Adatkezelő:** Czumbil Konrád
-
 Kapcsolatfelvétel a dokumentum végén található hivatalos Discord szerveren keresztül történhet.
 
 ---
